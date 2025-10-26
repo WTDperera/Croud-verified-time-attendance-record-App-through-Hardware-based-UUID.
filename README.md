@@ -1,0 +1,2 @@
+# Croud-verified-time-attendance-record-App-through-Hardware-based-UUID.
+This Android application is designed to record student attendance accurately using crowd verification and hardware-based UUIDs. Traditional attendance methods like manual marking, GPS, or biometric systems are often slow, expensive, or raise privacy issues. Our system provides a secure, low-cost, and privacy-friendly solution.
